@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner.jfif" alt="Evamir-i Tekviniye - Doğuş Bişaroğlu Banner" width="100%" />
+  <img src="banner.jfif" alt="Evamir-i Tekviniye - Doğuş Bışaroğlu Banner" width="100%" />
   
   <br/><br/>
 
