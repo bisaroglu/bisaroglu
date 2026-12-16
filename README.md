@@ -3,7 +3,7 @@
   
   <br/><br/>
 
-  <h1>Hi there, I'm Doğuş Bişaroğlu</h1>
+  <h1>Hi there, I'm Doğuş Bışaroğlu</h1>
   
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=70A5FD&width=435&lines=Software+Engineering+Student;Data+Science+%26+AI+Enthusiast;.NET+%26+Python+Developer;Building+Scalable+Architectures" alt="Typing SVG" />
 </div>
